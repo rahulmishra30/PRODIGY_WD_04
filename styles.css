@@ -1,0 +1,184 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #101820;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #00c2ff;
+}
+
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 40px;
+    background: linear-gradient(120deg, #2a2a72, #009ffd);
+    color: white;
+}
+
+.home .content h1 {
+    font-size: 48px;
+}
+
+.home .content span {
+    color: #00eaff;
+}
+
+.home .btn {
+    background: white;
+    padding: 10px 20px;
+    color: #2a2a72;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+
+.home .image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 40px;
+}
+
+
+.about {
+    padding: 60px 40px;
+    text-align: center;
+    background-color:#f6ebeb;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about .info {
+    margin-top: 25px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+.projects {
+    padding: 60px 40px;
+    background: #ffffff;
+}
+
+.projects h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 800;
+}
+
+.project-container {
+    display: flex;
+    gap: 20px;  
+    flex-wrap: wrap;
+    background-color: #ffffff;
+}
+
+.project-card {
+    width: 30%;
+    background: #050122;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.project-card p{
+    font-size: smaller;
+}
+
+.project-card a {
+    color: #58c7d2;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+
+.contact {
+    padding: 60px 40px;
+    background: #2a2a72;
+    color: white;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.contact .btn {
+    background: #00eaff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+footer {
+    background: #101820;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
